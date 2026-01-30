@@ -1,0 +1,48 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.info
+*.ts
+# Virtual environment
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Django-specific
+*.log
+*.pot
+# Local settings file (often contains secrets)
+local_settings.py
+# SQLite database file
+db.sqlite3
+# Media and static file storage (these are generated/collected on deployment)
+media/
+static/
+# IDE-specific files (e.g., VS Code, PyCharm)
+.idea/
+.vscode/
+
+# OS-specific
+.DS_Store
